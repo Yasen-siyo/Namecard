@@ -1,0 +1,825 @@
+{
+  "schema_version": 2,
+  "updated": "2026-12-07",
+  "policy": {
+    "live": "파일은 main_performers와 guest_performers를 구분. HTML은 두 목록의 합집합을 같은 스타일로 강조.",
+    "festival": "실제로 참가한 스테이지/아티스트만 포함.",
+    "meet": "참가한 토크·Meet 스테이지의 출연진. 행사에서 guest로 호칭해도 라이브의 특별 게스트와 구별.",
+    "unknown": "미확인 출연은 추정하지 않음. 기존 참가 기록 기반 항목은 basis에 명시.",
+    "member_keys": "HTML의 오시 key와 main_performers의 ID를 일치시킨다. 그룹 구성은 공연 당시 명단을 고정하며 현재 소속으로 자동 확대하지 않는다.",
+    "guest_coverage": "확인된 게스트만 기록. 빈 배열은 게스트가 없다는 확정이 아니라 미등록일 수 있음. guest_status로 구분."
+  },
+  "members": {
+    "marine": "宝鐘マリン",
+    "kanata": "天音かなた",
+    "azki": "AZKi",
+    "lamy": "雪花ラミィ",
+    "mio": "大神ミオ",
+    "okayu": "猫又おかゆ",
+    "su": "水宮枢",
+    "kiara": "Takanashi Kiara",
+    "baelz": "Hakos Baelz",
+    "flare": "不知火フレア",
+    "noel": "白銀ノエル",
+    "towa": "常闇トワ",
+    "koyori": "博衣こより",
+    "chloe": "沙花叉クロヱ",
+    "pekora": "兎田ぺこら",
+    "aki": "アキ・ローゼンタール",
+    "matsuri": "夏色まつり",
+    "choco": "癒月ちょこ",
+    "korone": "戌神ころね",
+    "botan": "獅白ぼたん",
+    "risu": "Ayunda Risu",
+    "iofi": "Airani Iofifteen",
+    "reine": "Pavolia Reine",
+    "ina": "Ninomae Ina’nis",
+    "gura": "Gawr Gura",
+    "laplus": "ラプラス・ダークネス",
+    "fuwawa": "Fuwawa Abyssgard",
+    "mococo": "Mococo Abyssgard",
+    "calliope": "Mori Calliope",
+    "ame": "Watson Amelia",
+    "irys": "IRyS",
+    "fauna": "Ceres Fauna",
+    "kronii": "Ouro Kronii",
+    "mumei": "Nanashi Mumei",
+    "shiori": "Shiori Novella",
+    "bijou": "Koseki Bijou",
+    "nerissa": "Nerissa Ravencroft",
+    "miko": "さくらみこ",
+    "suisei": "星街すいせい",
+    "fubuki": "白上フブキ",
+    "sora": "ときのそら",
+    "roboco": "ロボ子さん",
+    "ayame": "百鬼あやめ",
+    "subaru": "大空スバル",
+    "watame": "角巻わため",
+    "nene": "桃鈴ねね",
+    "lui": "鷹嶺ルイ",
+    "moona": "Moona Hoshinova",
+    "ollie": "Kureiji Ollie",
+    "zeta": "Vestia Zeta",
+    "kobo": "Kobo Kanaeru",
+    "elizabeth": "Elizabeth Rose Bloodflame",
+    "gigi": "Gigi Murin",
+    "cecilia": "Cecilia Immergreen",
+    "raora": "Raora Panthera",
+    "kanade": "音乃瀬奏",
+    "ririka": "一条莉々華",
+    "raden": "儒烏風亭らでん",
+    "hajime": "轟はじめ",
+    "anya": "Anya Melfissa",
+    "kaela": "Kaela Kovalskia",
+    "iroha": "風真いろは",
+    "polka": "尾丸ポルカ",
+    "tatsuya_ishii": "石井竜也"
+  },
+  "events": [
+    {
+      "event_id": "A40",
+      "date": "2022-08-28",
+      "title": "Seoul POPCON 2022",
+      "attended_scope": "hololive Meet · Takanashi Kiara / Hakos Baelz",
+      "main_performers": [
+        "kiara",
+        "baelz"
+      ],
+      "source_urls": [
+        "https://en.seoulpopcon.org/pr/?bmode=view&idx=11051988"
+      ],
+      "basis": "existing_attendance_record",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A41",
+      "date": "2022-12-04",
+      "title": "AGF Korea 2022",
+      "attended_scope": "RED STAGE · Shiranui Flare / Shirogane Noel",
+      "main_performers": [
+        "flare",
+        "noel"
+      ],
+      "source_urls": [],
+      "basis": "existing_attendance_record",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A03",
+      "date": "2023-10-13",
+      "title": "常闇トワ 1stソロライブ “Break your ×××”",
+      "attended_scope": "",
+      "main_performers": [
+        "towa"
+      ],
+      "source_urls": [
+        "https://towa1stlive.hololivepro.com/information"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A39",
+      "date": "2023-12-03",
+      "title": "AGF Korea 2023",
+      "attended_scope": "RED STAGE · Hakui Koyori / Sakamata Chloe",
+      "main_performers": [
+        "koyori",
+        "chloe"
+      ],
+      "source_urls": [
+        "https://hololivemeet.hololivepro.com/eventschedule/"
+      ],
+      "basis": "existing_attendance_record",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A04",
+      "date": "2023-12-06",
+      "title": "1st兎田ぺこらいぶ「うさぎ the MEGAMI!!」",
+      "attended_scope": "",
+      "main_performers": [
+        "pekora"
+      ],
+      "source_urls": [
+        "https://hololive.hololivepro.com/events/1st-usada-pekolive/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "메인과 게스트를 분리 저장. HTML 강조는 양쪽 모두 적용.",
+      "guest_performers": [
+        "flare",
+        "noel",
+        "marine"
+      ],
+      "guest_status": "confirmed_list"
+    },
+    {
+      "event_id": "A06 + A07",
+      "date": "2024-03-16",
+      "title": "hololive SUPER EXPO 2024 & hololive 5th fes. Capture the Moment",
+      "attended_scope": "EXPO Day 2 · fes Stage 1",
+      "main_performers": [
+        "aki",
+        "matsuri",
+        "choco",
+        "korone",
+        "noel",
+        "marine",
+        "kanata",
+        "botan",
+        "koyori",
+        "chloe",
+        "risu",
+        "iofi",
+        "reine",
+        "kiara",
+        "ina",
+        "gura",
+        "baelz"
+      ],
+      "source_urls": [
+        "https://hololivesuperexpo2024.hololivepro.com/en/fes/cast/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "참가한 fes 스테이지의 메인 출연진만 포함. EXPO 전체 출연진으로 확대하지 않음.",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "C01",
+      "date": "2024-05-23",
+      "title": "hololive Campus Festival in Korea / hololive Meet Stage",
+      "attended_scope": "hololive Meet Stage",
+      "main_performers": [
+        "towa",
+        "laplus"
+      ],
+      "source_urls": [
+        "https://hololivemeet.hololivepro.com/eventschedule/"
+      ],
+      "basis": "existing_attendance_record",
+      "notes": "기존 참가 기록 및 행사 정보 기준. 공식 메인 출연진 재검증 필요.",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A38",
+      "date": "2024-08-18",
+      "title": "Seoul POPCON 2024",
+      "attended_scope": "hololive English Stage · FUWAMOCO",
+      "main_performers": [
+        "fuwawa",
+        "mococo"
+      ],
+      "source_urls": [
+        "https://hololivemeet.hololivepro.com/eventschedule/"
+      ],
+      "basis": "existing_attendance_record",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "C02",
+      "date": "2024-08-25",
+      "title": "hololive English 2nd Concert -Breaking Dimensions-",
+      "attended_scope": "",
+      "main_performers": [
+        "calliope",
+        "kiara",
+        "ina",
+        "gura",
+        "ame",
+        "irys",
+        "fauna",
+        "kronii",
+        "mumei",
+        "baelz",
+        "shiori",
+        "bijou",
+        "nerissa",
+        "fuwawa",
+        "mococo"
+      ],
+      "source_urls": [
+        "https://breakingdimensions.hololivepro.com/information/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "기록상 관람 Day가 확정되지 않아 공통 메인 출연진 기준.",
+      "guest_performers": [
+        "korone",
+        "suisei",
+        "moona",
+        "kobo"
+      ],
+      "guest_status": "confirmed_list"
+    },
+    {
+      "event_id": "A08",
+      "date": "2024-10-26",
+      "title": "さくらみこ1st Live “flower fantasista!”",
+      "attended_scope": "",
+      "main_performers": [
+        "miko"
+      ],
+      "source_urls": [
+        "https://flowerfantasista.hololivepro.com/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A09",
+      "date": "2024-12-07",
+      "title": "宝鐘マリン1stライブ「Ahoy!! キミたちみんなパイレーツ♡」",
+      "attended_scope": "Day 1 / Day 2",
+      "main_performers": [
+        "marine"
+      ],
+      "source_urls": [
+        "https://hololive.hololivepro.com/events/ahoy-youre-all-pirates/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "메인과 게스트를 분리 저장. HTML 강조는 양쪽 모두 적용. 등록 게스트는 Day 1 공식 리포트 기준. Day 2 목록은 미검토.",
+      "guest_performers": [
+        "fubuki",
+        "mio",
+        "kanata",
+        "korone",
+        "noel",
+        "lamy",
+        "tatsuya_ishii"
+      ],
+      "guest_status": "confirmed_list_partial"
+    },
+    {
+      "event_id": "A10",
+      "date": "2024-12-28",
+      "title": "Hoshimachi Suisei Live Tour 2024 “Spectra of Nova”",
+      "attended_scope": "Fukuoka",
+      "main_performers": [
+        "suisei"
+      ],
+      "source_urls": [
+        "https://hololive.hololivepro.com/events/spectra-of-nova/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "C03",
+      "date": "2025-02-01",
+      "title": "Hoshimachi Suisei 日本武道館 Live “SuperNova”",
+      "attended_scope": "",
+      "main_performers": [
+        "suisei"
+      ],
+      "source_urls": [],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A11",
+      "date": "2025-02-13",
+      "title": "白上フブキ1stソロライブ FBKINGDOM “ANTHEM”",
+      "attended_scope": "",
+      "main_performers": [
+        "fubuki"
+      ],
+      "source_urls": [
+        "https://fbkingdom.hololivepro.com/live/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A13 + A12",
+      "date": "2025-03-08",
+      "title": "hololive SUPER EXPO 2025 & hololive 6th fes. Color Rise Harmony",
+      "attended_scope": "EXPO Day 1 · fes CREATORS' STAGE",
+      "main_performers": [
+        "sora",
+        "roboco",
+        "azki",
+        "miko",
+        "suisei",
+        "ayame",
+        "subaru",
+        "mio",
+        "okayu",
+        "pekora",
+        "flare",
+        "noel",
+        "marine",
+        "watame",
+        "towa",
+        "nene",
+        "lui",
+        "koyori",
+        "moona",
+        "iofi",
+        "ollie",
+        "zeta",
+        "kobo",
+        "calliope",
+        "kiara",
+        "irys",
+        "baelz",
+        "bijou",
+        "nerissa",
+        "fuwawa",
+        "mococo"
+      ],
+      "source_urls": [
+        "https://hololivesuperexpo2025.hololivepro.com/en/fes/cast/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "참가한 fes 스테이지의 메인 출연진만 포함. EXPO 전체 출연진으로 확대하지 않음.",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A14",
+      "date": "2025-05-28",
+      "title": "猫又おかゆ 2nd Live.「ぺるそにゃ～りすぺくと」",
+      "attended_scope": "",
+      "main_performers": [
+        "okayu"
+      ],
+      "source_urls": [
+        "https://shop.hololivepro.com/en/products/nekomataokayu_2ndlive_digitalmessageboard"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A15",
+      "date": "2025-07-05",
+      "title": "hololive GAMERS fes. 超超超超ゲーマーズ2",
+      "attended_scope": "Day 1 / Day 2",
+      "main_performers": [
+        "fubuki",
+        "mio",
+        "okayu",
+        "korone"
+      ],
+      "source_urls": [
+        "https://fanding.kr/en/%40hololivexfandingevent/post/137415/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A16",
+      "date": "2025-08-13",
+      "title": "Amane Kanata 1st Solo Live “LOCK ON”",
+      "attended_scope": "",
+      "main_performers": [
+        "kanata"
+      ],
+      "source_urls": [
+        "https://hololive.hololivepro.com/events/lock-on/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "C04",
+      "date": "2025-08-25",
+      "title": "hololive English 3rd Concert -All for One-",
+      "attended_scope": "08.25 · KST",
+      "main_performers": [
+        "calliope",
+        "kiara",
+        "ina",
+        "irys",
+        "kronii",
+        "baelz",
+        "shiori",
+        "bijou",
+        "nerissa",
+        "fuwawa",
+        "mococo",
+        "elizabeth",
+        "gigi",
+        "cecilia",
+        "raora"
+      ],
+      "source_urls": [
+        "https://all-for-one.hololivepro.com/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A17",
+      "date": "2025-09-10",
+      "title": "大神ミオ 1st Live.「Our Sparkle」",
+      "attended_scope": "",
+      "main_performers": [
+        "mio"
+      ],
+      "source_urls": [
+        "https://fanding.kr/%40hololivexfandingevent/post/151729/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A18",
+      "date": "2025-10-29",
+      "title": "Tokoyami Towa 2nd Live “SHINier”",
+      "attended_scope": "",
+      "main_performers": [
+        "towa"
+      ],
+      "source_urls": [
+        "https://shinier.hololivepro.com/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A19",
+      "date": "2025-11-19",
+      "title": "AZKi SOLO LiVE 2025 “Departure”",
+      "attended_scope": "",
+      "main_performers": [
+        "azki"
+      ],
+      "source_urls": [
+        "https://hololive.hololivepro.com/events/departure/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A21",
+      "date": "2025-12-06",
+      "title": "hololive STAGE World Tour ’25 -Synchronize!-",
+      "attended_scope": "Seoul · AGF 2025",
+      "main_performers": [
+        "nene",
+        "ollie",
+        "calliope",
+        "irys",
+        "nerissa"
+      ],
+      "source_urls": [
+        "https://hololive.hololivepro.com/en/events/hololivestage25/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "메인과 게스트를 분리 저장. HTML 강조는 양쪽 모두 적용.",
+      "guest_performers": [
+        "azki",
+        "kanata"
+      ],
+      "guest_status": "confirmed_list"
+    },
+    {
+      "event_id": "A22",
+      "date": "2025-12-07",
+      "title": "AGF 2025 RED STAGE hololive Meet",
+      "attended_scope": "RED STAGE · Gigi Murin / Koseki Bijou",
+      "main_performers": [
+        "gigi",
+        "bijou"
+      ],
+      "source_urls": [
+        "https://agfkorea.com/"
+      ],
+      "basis": "existing_attendance_record",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A23",
+      "date": "2025-12-16",
+      "title": "ReGLOSS 1st Live “Flashpoint”",
+      "attended_scope": "",
+      "main_performers": [
+        "kanade",
+        "ririka",
+        "raden",
+        "hajime"
+      ],
+      "source_urls": [
+        "https://hololive.hololivepro.com/events/flashpoint/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A24",
+      "date": "2026-01-17",
+      "title": "hololive 3rd Generation Live #きゅるるん大作戦 〜最強アイドル、推すしかないでしょ〜",
+      "attended_scope": "Day 1 / Day 2",
+      "main_performers": [
+        "pekora",
+        "flare",
+        "noel",
+        "marine"
+      ],
+      "source_urls": [
+        "https://hololive.hololivepro.com/events/operation-heartful-cuties/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A25",
+      "date": "2026-02-21",
+      "title": "Hoshimachi Suisei Live “SuperNova: REBOOT”",
+      "attended_scope": "",
+      "main_performers": [
+        "suisei"
+      ],
+      "source_urls": [
+        "https://fanding.kr/%40hololivexfandingevent/post/172757/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A26 + A27",
+      "date": "2026-03-06",
+      "title": "hololive SUPER EXPO 2026 & hololive 7th fes. Ridin’ on Dreams",
+      "attended_scope": "EXPO Day 1 · fes Stage 4",
+      "main_performers": [
+        "roboco",
+        "suisei",
+        "aki",
+        "marine",
+        "towa",
+        "moona",
+        "anya",
+        "kaela",
+        "calliope",
+        "kronii",
+        "bijou",
+        "nerissa",
+        "kanade",
+        "ririka",
+        "raden",
+        "hajime"
+      ],
+      "source_urls": [
+        "https://hololivesuperexpo.hololivepro.com/2026/en/fes/cast/?tab=stage4"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "참가한 fes 스테이지의 메인 출연진만 포함. EXPO 전체 출연진으로 확대하지 않음.",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A28",
+      "date": "2026-04-29",
+      "title": "秘密結社holoX Live 2026「First MISSION」",
+      "attended_scope": "",
+      "main_performers": [
+        "laplus",
+        "lui",
+        "koyori",
+        "iroha"
+      ],
+      "source_urls": [
+        "https://hololive.hololivepro.com/events/first-mission/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A29",
+      "date": "2026-07-04",
+      "title": "hololive English 4th Concert -Serendipity-",
+      "attended_scope": "Day 1 / Day 2",
+      "main_performers": [
+        "calliope",
+        "kiara",
+        "ina",
+        "irys",
+        "kronii",
+        "baelz",
+        "shiori",
+        "bijou",
+        "nerissa",
+        "fuwawa",
+        "mococo",
+        "elizabeth",
+        "gigi",
+        "cecilia",
+        "raora"
+      ],
+      "source_urls": [
+        "https://serendipity.hololivepro.com/information/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [
+        "zeta",
+        "kobo",
+        "watame",
+        "mio"
+      ],
+      "guest_status": "confirmed_list"
+    },
+    {
+      "event_id": "A30",
+      "date": "2026-07-29",
+      "title": "桃鈴ねね 1st Live「花咲く＊ねねねねねねねね超開花！」",
+      "attended_scope": "",
+      "main_performers": [
+        "nene"
+      ],
+      "source_urls": [
+        "https://coveredge.cover-corp.com/en/list/6492"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A31",
+      "date": "2026-09-26",
+      "title": "ねぽっくす！ 〜ねぽらぼ×秘密結社holoX〜",
+      "attended_scope": "Day 1 / Day 2",
+      "main_performers": [
+        "nene",
+        "polka",
+        "lamy",
+        "botan",
+        "lui",
+        "laplus",
+        "koyori",
+        "iroha"
+      ],
+      "source_urls": [
+        "https://contents-abema.com/nepox2026/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A32",
+      "date": "2026-10-06",
+      "title": "IRyS 1st Concert “HOPE ||: Beyond the Stars”",
+      "attended_scope": "",
+      "main_performers": [
+        "irys"
+      ],
+      "source_urls": [
+        "https://hololive.hololivepro.com/events/hope-beyond-the-stars/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A33",
+      "date": "2026-10-29",
+      "title": "Sakura Miko 2nd Live “Blooming Parade!!”",
+      "attended_scope": "",
+      "main_performers": [
+        "miko"
+      ],
+      "source_urls": [
+        "https://blooming-parade.hololivepro.com/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A34",
+      "date": "2026-11-07",
+      "title": "ときのそら 9th Anniversary Party「Everyday of Light」",
+      "attended_scope": "Sunlight Stage / Moonlight Stage",
+      "main_performers": [
+        "sora"
+      ],
+      "source_urls": [
+        "https://hololive.hololivepro.com/events/everyday-of-light/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A36",
+      "date": "2026-11-21",
+      "title": "WONDERLIVET 2026",
+      "attended_scope": "Midnight Grand Orchestra",
+      "main_performers": [
+        "suisei"
+      ],
+      "source_urls": [
+        "https://facility.ticketlink.co.kr/help/notice/65702"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "참가 기록에 지정된 Midnight Grand Orchestra의 보컬 스이세이. 페스 전체 라인업은 포함하지 않음.",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A37",
+      "date": "2026-12-01",
+      "title": "Hakos Baelz 1st Concert “REGALIA”",
+      "attended_scope": "",
+      "main_performers": [
+        "baelz"
+      ],
+      "source_urls": [
+        "https://hololive.hololivepro.com/en/events/regalia/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "",
+      "guest_performers": [],
+      "guest_status": "not_reviewed"
+    }
+  ]
+}
