@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "policy": {
     "live": "파일은 main_performers와 guest_performers를 구분. HTML은 두 목록의 합집합을 같은 스타일로 강조.",
     "festival": "실제로 참가한 스테이지/아티스트만 포함.",
@@ -197,18 +197,41 @@
       "event_id": "C01",
       "date": "2024-05-23",
       "title": "hololive Campus Festival in Korea / hololive Meet Stage",
-      "attended_scope": "hololive Meet Stage",
+      "attended_scope": "05.23 · 常闇トワ & ラプラス・ダークネス / 05.26 · Ninomae Ina’nis & Ouro Kronii / MEGABOX COEX",
       "main_performers": [
         "towa",
-        "laplus"
+        "laplus",
+        "ina",
+        "kronii"
       ],
       "source_urls": [
         "https://hololivemeet.hololivepro.com/eventschedule/"
       ],
-      "basis": "existing_attendance_record",
-      "notes": "기존 참가 기록 및 행사 정보 기준. 공식 메인 출연진 재검증 필요.",
+      "basis": "user_confirmed",
+      "notes": "사용자가 두 날짜 모두 현장 참가, 날짜별 출연진과 장소를 확인함 (2026-12-08).",
       "guest_performers": [],
-      "guest_status": "not_reviewed"
+      "guest_status": "not_reviewed",
+      "attended_dates": [
+        "2024-05-23",
+        "2024-05-26"
+      ],
+      "venue": "MEGABOX COEX",
+      "stages": [
+        {
+          "date": "2024-05-23",
+          "main_performers": [
+            "towa",
+            "laplus"
+          ]
+        },
+        {
+          "date": "2024-05-26",
+          "main_performers": [
+            "ina",
+            "kronii"
+          ]
+        }
+      ]
     },
     {
       "event_id": "A38",
