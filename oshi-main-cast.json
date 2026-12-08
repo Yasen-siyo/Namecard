@@ -97,16 +97,22 @@
       "event_id": "A41",
       "date": "2022-12-04",
       "title": "AGF Korea 2022",
-      "attended_scope": "RED STAGE · Shiranui Flare / Shirogane Noel",
+      "attended_scope": "hololive Meet · RED STAGE · Shiranui Flare / Shirogane Noel",
       "main_performers": [
         "flare",
         "noel"
       ],
-      "source_urls": [],
+      "source_urls": [
+        "https://twfan.net/hashtag/%E4%B8%8D%E7%9F%A5%E7%81%AB%E3%83%95%E3%83%AC%E3%82%A2/old/15"
+      ],
       "basis": "existing_attendance_record",
       "notes": "",
       "guest_performers": [],
-      "guest_status": "not_reviewed"
+      "guest_status": "not_reviewed",
+      "meet_verification": {
+        "checked_on": "2026-12-08",
+        "basis": "공식 hololive_event 게시물 보존본: 2022-12-04 플레어·노엘 토크쇼. 현재 Meet 일정 페이지는 2023년부터 제공."
+      }
     },
     {
       "event_id": "A03",
@@ -128,7 +134,7 @@
       "event_id": "A39",
       "date": "2023-12-03",
       "title": "AGF Korea 2023",
-      "attended_scope": "RED STAGE · Hakui Koyori / Sakamata Chloe",
+      "attended_scope": "hololive Meet · RED STAGE · Hakui Koyori / Sakamata Chloe",
       "main_performers": [
         "koyori",
         "chloe"
@@ -139,7 +145,11 @@
       "basis": "existing_attendance_record",
       "notes": "",
       "guest_performers": [],
-      "guest_status": "not_reviewed"
+      "guest_status": "not_reviewed",
+      "meet_verification": {
+        "checked_on": "2026-12-08",
+        "basis": "공식 Meet 일정: Anime x Game Festival 2023, December 2-3. 참가일 12-03 일치."
+      }
     },
     {
       "event_id": "A04",
@@ -550,7 +560,7 @@
       "event_id": "A21",
       "date": "2025-12-06",
       "title": "hololive STAGE World Tour ’25 -Synchronize!-",
-      "attended_scope": "Seoul · AGF 2025",
+      "attended_scope": "hololive Meet · Seoul · AGF 2025",
       "main_performers": [
         "nene",
         "ollie",
@@ -559,7 +569,8 @@
         "nerissa"
       ],
       "source_urls": [
-        "https://hololive.hololivepro.com/en/events/hololivestage25/"
+        "https://hololive.hololivepro.com/en/events/hololivestage25/",
+        "https://hololivemeet.hololivepro.com/eventschedule/"
       ],
       "basis": "main_billing_or_official_cast",
       "notes": "메인과 게스트를 분리 저장. HTML 강조는 양쪽 모두 적용.",
@@ -567,24 +578,33 @@
         "azki",
         "kanata"
       ],
-      "guest_status": "confirmed_list"
+      "guest_status": "confirmed_list",
+      "meet_verification": {
+        "checked_on": "2026-12-08",
+        "basis": "공식 Meet 일정: Anime x Game Festival AGF 2025, Concert, December 6. 참가일 일치."
+      }
     },
     {
       "event_id": "A22",
       "date": "2025-12-07",
       "title": "AGF 2025 RED STAGE hololive Meet",
-      "attended_scope": "RED STAGE · Gigi Murin / Koseki Bijou",
+      "attended_scope": "hololive Meet · RED STAGE · Gigi Murin / Koseki Bijou",
       "main_performers": [
         "gigi",
         "bijou"
       ],
       "source_urls": [
-        "https://agfkorea.com/"
+        "https://agfkorea.com/",
+        "https://www.youtube.com/watch?v=3VcrmzbDIl0"
       ],
       "basis": "existing_attendance_record",
       "notes": "",
       "guest_performers": [],
-      "guest_status": "not_reviewed"
+      "guest_status": "not_reviewed",
+      "meet_verification": {
+        "checked_on": "2026-12-08",
+        "basis": "현재 Meet 일정의 12-06 Concert와 별도인 12-07 RED STAGE. 주최 측 AniplusTV가 hololive Meet @ AGF Korea 2025로 표기."
+      }
     },
     {
       "event_id": "A23",
