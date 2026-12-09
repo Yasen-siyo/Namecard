@@ -46,7 +46,19 @@ for(const [slide,prepend] of [[slides[slides.length-1],true],[slides[0],false]])
  copy.dataset.loopClone='true';
  if(prepend)gallery.prepend(copy);else gallery.append(copy);
 }
-function jumpTo(position){gallery.scrollTo({left:gallery.clientWidth*position,behavior:'instant'});}
+// Use rendered slide positions. Rounded clientWidth accumulates error on fractional mobile widths.
+const panels=[...gallery.querySelectorAll('.slide')];
+function panelLeft(n){return panels[n].getBoundingClientRect().left-panels[0].getBoundingClientRect().left;}
+function nearestPanel(){
+ const center=gallery.getBoundingClientRect().left+gallery.getBoundingClientRect().width/2;
+ let best=0,distance=Infinity;
+ panels.forEach((panel,n)=>{
+  const rect=panel.getBoundingClientRect(),delta=Math.abs(rect.left+rect.width/2-center);
+  if(delta<distance){best=n;distance=delta;}
+ });
+ return best;
+}
+function jumpTo(position){gallery.scrollTo({left:panelLeft(position),behavior:'instant'});}
 
 function sync(i){active=i;const key=keys[i],t=themes[key];buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.theme===key)));slides.forEach((s,n)=>s.inert=n!==i);for(const k of ['ink','bg','accent'])document.documentElement.style.setProperty('--'+k,t[k]);document.querySelector('meta[name="theme-color"]').content=t.bg;window.dispatchEvent(new CustomEvent('oshi-theme-change',{detail:{key}}));document.getElementById('slide-status').textContent=t.jp+' ('+(i+1)+' / '+keys.length+')';try{localStorage.setItem('yasen-theme',key)}catch(e){}}
 // Commit the selected tab only after scrolling settles, never at intermediate positions.
@@ -54,8 +66,7 @@ function scheduleCommit(delay=160){
  clearTimeout(settleTimer);if(pointerHeld)return;
  settleTimer=setTimeout(()=>{
   if(pointerHeld||!gallery.clientWidth)return;
-  const position=Math.max(0,Math.min(keys.length+1,Math.round(gallery.scrollLeft/gallery.clientWidth)));
-  if(Math.abs(gallery.scrollLeft-position*gallery.clientWidth)>1){scheduleCommit();return;}
+  const position=nearestPanel();
   const i=wrap(position-1);targetIndex=null;
   if(position===0||position===keys.length+1)jumpTo(i+1);
   if(i!==active)sync(i);
@@ -65,10 +76,10 @@ function go(i,smooth=true){
  i=wrap(i);targetIndex=i;clearTimeout(settleTimer);
  const animate=smooth&&!matchMedia('(prefers-reduced-motion: reduce)').matches;
  let position=i+1;
- const current=Math.round(gallery.scrollLeft/(gallery.clientWidth||1));
+ const current=nearestPanel();
  if(animate&&current===keys.length&&i===0)position=keys.length+1;
  else if(animate&&current===1&&i===keys.length-1)position=0;
- gallery.scrollTo({left:gallery.clientWidth*position,behavior:animate?'smooth':'instant'});
+ gallery.scrollTo({left:panelLeft(position),behavior:animate?'smooth':'instant'});
  if(!animate){targetIndex=null;sync(i);}else scheduleCommit();
 }
 buttons.forEach((b,i)=>b.addEventListener('click',()=>go(i)));
