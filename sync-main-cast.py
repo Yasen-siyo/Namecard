@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Run: python sync-main-cast.py [path/to/index.html]. No network required."""
-import csv, json, re, sys
+import base64, csv, hashlib, json, re, sys
 from pathlib import Path
 base=Path(__file__).resolve().parent
 page=Path(sys.argv[1]) if len(sys.argv)>1 else base/'index.html'
@@ -36,6 +36,18 @@ code='''<script id="oshi-event-emphasis">
 </script>'''
 html,n=re.subn(r'<script id="oshi-event-emphasis">[\s\S]*?</script>',lambda _:block+code,html)
 if n!=1: raise ValueError('Expected one highlight script')
+# Refresh hashes after editing the page's executable scripts.
+scripts = re.findall(r'<script(?: id="oshi-event-emphasis")?>(.*?)</script>', html, re.S)
+if len(scripts) != 3:
+    raise ValueError('Review executable scripts before updating CSP')
+hashes = []
+for script in scripts:
+    digest = hashlib.sha256(script.encode('utf-8')).digest()
+    hashes.append("'sha256-" + base64.b64encode(digest).decode('ascii') + "'")
+html, count = re.subn(r'(<meta http-equiv="Content-Security-Policy" content="[^"]*?script-src )[^;"]+',
+                      lambda match: match[1] + ' '.join(hashes), html)
+if count != 1:
+    raise ValueError('Expected one script-src directive in the CSP')
 page.write_text(html,encoding='utf-8')
 with (base/'oshi-main-cast.csv').open('w',encoding='utf-8-sig',newline='') as f:
     out=csv.writer(f)
