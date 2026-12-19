@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-08",
+  "updated": "2026-12-19",
   "policy": {
     "live": "파일은 main_performers와 guest_performers를 구분. HTML은 두 목록의 합집합을 같은 스타일로 강조.",
     "festival": "실제로 참가한 스테이지/아티스트만 포함.",
@@ -73,7 +73,8 @@
     "kaela": "Kaela Kovalskia",
     "iroha": "風真いろは",
     "polka": "尾丸ポルカ",
-    "tatsuya_ishii": "石井竜也"
+    "tatsuya_ishii": "石井竜也",
+    "three": "すりぃ"
   },
   "events": [
     {
@@ -863,6 +864,25 @@
       "notes": "",
       "guest_performers": [],
       "guest_status": "not_reviewed"
+    },
+    {
+      "event_id": "A42",
+      "date": "2026-12-16",
+      "title": "鷹嶺ルイ 1st Live “REBELLION”",
+      "attended_scope": "",
+      "main_performers": [
+        "lui"
+      ],
+      "source_urls": [
+        "https://rebellion.hololivepro.com/",
+        "https://x.com/hololivetv/status/2133178275606511799"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "Kanadevia Hall",
+      "guest_performers": [
+        "three"
+      ],
+      "guest_status": "confirmed_list"
     }
   ]
 }
