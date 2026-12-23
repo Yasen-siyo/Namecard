@@ -17,23 +17,7 @@ if page_ids != ids: raise ValueError('Timeline/catalog event IDs differ: '+str(p
 payload=json.dumps(catalog,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
 block='<script id="oshi-main-cast-data" type="application/json">'+payload+'</script>'
 html=re.sub(r'<script id="oshi-main-cast-data"[^>]*>[\s\S]*?</script>','',html)
-code='''<script id="oshi-event-emphasis">
-(()=>{
- const catalog=JSON.parse(document.getElementById('oshi-main-cast-data').textContent);
- const cast=new Map(catalog.events.map(e=>[e.event_id,new Set([...e.main_performers,...(e.guest_performers||[])])]));
- const events=[...document.querySelectorAll('.archive-event')];
- function update(key){
-   for(const el of events){
-     const match=cast.get(el.dataset.id)?.has(key)===true;
-     el.classList.toggle('is-oshi-event',match);
-     if(match) el.dataset.highlightMember=key;
-     else delete el.dataset.highlightMember;
-   }
- }
- window.addEventListener('oshi-theme-change',e=>update(e.detail.key));
- update(keys[active]);
-})();
-</script>'''
+code=re.search(r'<script id="oshi-event-emphasis">[\s\S]*?</script>',html).group(0)
 html,n=re.subn(r'<script id="oshi-event-emphasis">[\s\S]*?</script>',lambda _:block+code,html)
 if n!=1: raise ValueError('Expected one highlight script')
 # Refresh hashes after editing the page's executable scripts.

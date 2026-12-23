@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-19",
+  "updated": "2026-12-23",
   "policy": {
     "live": "파일은 main_performers와 guest_performers를 구분. HTML은 두 목록의 합집합을 같은 스타일로 강조.",
     "festival": "실제로 참가한 스테이지/아티스트만 포함.",
@@ -881,6 +881,26 @@
       "notes": "Kanadevia Hall",
       "guest_performers": [
         "three"
+      ],
+      "guest_status": "confirmed_list"
+    },
+    {
+      "event_id": "A43",
+      "date": "2026-12-22",
+      "title": "Hakui Koyori 1st Live “Dream Spark”",
+      "attended_scope": "",
+      "main_performers": [
+        "koyori"
+      ],
+      "source_urls": [
+        "https://dream-spark.hololivepro.com/",
+        "https://dream-spark.hololivepro.com/news/02/"
+      ],
+      "basis": "main_billing_or_official_cast",
+      "notes": "東京ガーデンシアター",
+      "guest_performers": [
+        "azki",
+        "lamy"
       ],
       "guest_status": "confirmed_list"
     }
